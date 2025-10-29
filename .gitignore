@@ -6,6 +6,7 @@
 # Virtual environment directories
 env/
 venv/
+llvenv/
 
 # Database files
 db.sqlite3
