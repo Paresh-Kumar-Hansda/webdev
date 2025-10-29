@@ -1,0 +1,21 @@
+# Byte-compiled Python files
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+env/
+venv/
+
+# Database files
+db.sqlite3
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Other files to ignore
+__pycache__/
+*.log
+*.tmp
+
